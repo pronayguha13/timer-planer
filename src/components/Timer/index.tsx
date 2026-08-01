@@ -1,6 +1,7 @@
 import { useState } from "react";
 import style from "./style.module.css";
 import { createOccasionEntry } from "../../controllers/entry";
+import dayjs from "dayjs";
 
 const Timer = () => {
     const [occasion, setOccasion] = useState("");
@@ -47,6 +48,7 @@ const Timer = () => {
                 />
             </div>
             <button onClick={createOccasion}>Save Occasion</button>
+            <p>{dayjs("2026-12-13").diff(dayjs(), "day")} days remaining</p>
         </div>
     );
 };
